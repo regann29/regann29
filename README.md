@@ -86,63 +86,9 @@ Apps share data through connections called APIs, and weak ones can expose privat
 
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-
-### [<img src="https://img.shields.io/badge/Phishing%20Detection-FFB000?style=for-the-badge&logoColor=0A0E27" />](https://github.com/regann29/AI-Powered-Phishing-Detection-System)
-**AI-Powered Phishing Detection System**
-
-Fake emails and links trick people into giving away passwords and money. This app checks a link or email and gives it a risk score from 0 to 100, along with plain reasons why it looks suspicious, so anyone can understand the warning.
-
-`machine-learning` `web-app` `cybersecurity`
-
-**Status:** finished and working
-
-</td>
-<td width="50%" valign="top">
-
-### <img src="https://img.shields.io/badge/SignBridge%20AI-9B6BFF?style=for-the-badge&logoColor=0A0E27" />
-<!-- To link the demo, wrap the badge above like this: ### [<img src="..." />](YOUR-DEMO-LINK) -->
-**Sign Language to Speech Assistant**
-
-People who use sign language can find it hard to be understood by those who do not know it. This prototype turns hand signs into spoken words and also responds to voice commands, helping make everyday conversations more accessible.
-
-`accessibility` `ai` `web-app`
-
-**Status:** working demo, being improved
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### <img src="https://img.shields.io/badge/DocuMind-00D9FF?style=for-the-badge&logoColor=0A0E27" />
-<!-- To link the demo, wrap the badge above like this: ### [<img src="..." />](YOUR-DEMO-LINK) -->
-**AI Research Analyst**
-
-Finding answers across many documents takes hours. DocuMind is a team of AI helpers that reads your documents, searches the web when needed, checks its own answers, and puts everything into a clear report you can download.
-
-`ai-agents` `research` `python`
-
-**Status:** working demo, being improved
-
-</td>
-<td width="50%" valign="top">
-
-### [<img src="https://img.shields.io/badge/Coding%20Agent-9B6BFF?style=for-the-badge&logoColor=0A0E27" />](https://github.com/regann29/Coding-agent)
-**Safe AI Coding Helper**
-
-An AI helper that takes a coding task, reads the project, makes changes, tests them, and keeps improving until the task is done. It is built to be safe: it stays within allowed folders, cannot open secret files, runs only approved commands, asks before risky actions, and stops after a set number of steps.
-
-`ai-agents` `python` `safety`
-
-**Status:** working demo, being improved
-
-</td>
-</tr>
 </table>
 
-**More projects:** [SkillSwap Lite](https://github.com/regann29/Skillswap), a simple site where neighbors swap skills they can teach and want to learn, and Triad, a team of three AI helpers that checks whether software is ready to release.
+**More projects:** [AI-Powered Phishing Detection System](https://github.com/regann29/AI-Powered-Phishing-Detection-System), which scores links and emails from 0 to 100 and explains why they look suspicious. [Coding Agent](https://github.com/regann29/Coding-agent), a safe AI helper that reads, edits, and tests code within strict limits. [SkillSwap Lite](https://github.com/regann29/Skillswap), a simple site where neighbors swap skills they can teach and want to learn. SignBridge AI, a prototype that turns sign language into speech. DocuMind, an AI research analyst that turns documents into clear reports. Triad, a team of three AI helpers that checks whether software is ready to release.
 
 ## 🏁 HACKATHONS
 
