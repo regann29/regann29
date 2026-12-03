@@ -28,18 +28,38 @@
 
 ## 👋 ABOUT ME
 
+## 👋 ABOUT ME
+
 ```python
 # regan.py
 
-profile = {
-    "name": "Regan K.C.",
-    "studying": "Bachelor of Information Technology Management (BITM)",
-    "location": "Nepal",
-    "builds": ["secure software", "security automation tools", "AI agents"],
-    "works_with": ["Python", "backend technologies"],
-    "learning": ["Advanced Python", "Application Security", "AI & Machine Learning"],
-    "contact": "rkc179792@gmail.com",
-}
+class Developer:
+    """A student who builds secure software and AI tools."""
+
+    def __init__(self):
+        self.name = "Regan K.C."
+        self.studying = "Bachelor of Information Technology Management (BITM)"
+        self.location = "Nepal"
+        self.builds = ["secure software", "security automation tools", "AI agents"]
+        self.works_with = ["Python", "backend technologies"]
+        self.learning = ["Advanced Python", "Application Security", "AI & Machine Learning"]
+        self.featured = ["LifeOS", "PatchArena", "SOC Alert Triage", "API Security Scanner"]
+        self.contact = "rkc179792@gmail.com"
+
+    def introduce(self):
+        return f"Hi, I'm {self.name}, a student from {self.location}."
+
+    def build(self):
+        for project in self.featured:
+            yield f"Building: {project}"
+
+    def __repr__(self):
+        return f"Developer(name={self.name!r}, focus='Cybersecurity & AI')"
+
+
+if __name__ == "__main__":
+    regan = Developer()
+    print(regan.introduce())
 ```
 
 <div align="center">
